@@ -208,46 +208,7 @@ export default function CoreCapabilitiesSection() {
               </div>
             </div>
           </div>
-          
-          {/* Try Live Streaming Detection */}
-          <div className="flex flex-col items-center">
-            <h3 className="text-2xl md:text-3xl font-bold text-black mb-8 text-center">
-              Try Live Streaming Detection
-            </h3>
-            <div className="max-w-4xl w-full mx-auto">
-              {/* Camera Preview Area */}
-              <div className="bg-black rounded-xl p-16 min-h-[400px] flex items-center justify-center mb-6">
-                <div className="text-center text-gray-400">
-                  <svg className="w-24 h-24 mx-auto mb-4 opacity-50" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                    <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
-                    <circle cx="12" cy="13" r="4"></circle>
-                    <line x1="1" y1="1" x2="23" y2="23" strokeWidth="2"></line>
-                  </svg>
-                  <p className="text-lg text-gray-400">Camera preview will appear here</p>
-                </div>
-              </div>
-              
-              {/* Control Buttons */}
-              <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <button className="flex-1 sm:flex-initial bg-white hover:bg-gray-100 border-2 border-gray-300 text-black px-6 py-4 rounded-full font-semibold transition-colors flex items-center justify-center gap-2">
-                  <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                    <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
-                    <circle cx="12" cy="13" r="4"></circle>
-                  </svg>
-                  Start Camera
-                </button>
-                <button className="flex-1 sm:flex-initial bg-red-600 hover:bg-red-700 text-white px-6 py-4 rounded-full font-semibold transition-colors flex items-center justify-center gap-2">
-                  <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                    <circle cx="12" cy="12" r="10"></circle>
-                  </svg>
-                  Stop Detection
-                </button>
-                <button className="flex-1 sm:flex-initial bg-[#008EB0] hover:bg-[#007A96] text-white px-6 py-4 rounded-full font-semibold transition-colors">
-                  Start Live Detection
-                </button>
-              </div>
-            </div>
-          </div>
+
         </div>
       </div>
     </section>
